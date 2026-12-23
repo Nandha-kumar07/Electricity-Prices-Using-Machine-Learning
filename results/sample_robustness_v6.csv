@@ -1,0 +1,6 @@
+sample,hours,solar (EUR/MWh per GW),wind (EUR/MWh per GW)
+Full sample (MAIN),58993,"-4.43 [-4.71, -4.15]","-4.34 [-4.69, -3.93]"
+Only hours with price > 0 (bound; truncates on the outcome),57363,"-4.70 [-4.96, -4.46]","-4.47 [-4.87, -4.07]"
+Pre-28-Apr-2025 sample (descriptive only),55270,"-4.18 [-4.45, -3.93]","-4.30 [-4.76, -3.91]"
+2019-2023 only (no negative-price era),43811,"-4.50 [-4.87, -4.20]","-4.23 [-4.70, -3.78]"
+Excluding 2022 (gas-crisis year),50233,"-4.19 [-4.49, -3.88]","-3.67 [-3.97, -3.34]"

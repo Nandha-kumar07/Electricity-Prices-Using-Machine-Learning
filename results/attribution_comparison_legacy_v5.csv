@@ -1,0 +1,7 @@
+,PSI_share,SHAP_share,DML_EUR_per_SD,DML_share,corr_sign,DML_sign,read_causally
+solar,0.334,0.157,-19.646,0.368,-1.0,-1.0,True
+wind onshore,0.371,0.117,-13.469,0.252,-1.0,-1.0,True
+hydro water reservoir,0.025,0.074,-2.603,0.049,-1.0,-1.0,False
+hydro run-of-river and poundage,0.156,0.21,3.626,0.068,-1.0,1.0,False
+biomass,0.103,0.278,7.08,0.133,1.0,1.0,False
+other renewable,0.012,0.163,6.955,0.13,1.0,1.0,False

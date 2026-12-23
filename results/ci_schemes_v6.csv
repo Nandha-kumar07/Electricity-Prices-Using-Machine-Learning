@@ -1,0 +1,4 @@
+scheme,solar,wind
+week-block bootstrap (reported),"[-4.71, -4.15]","[-4.69, -3.93]"
+day-cluster bootstrap,"[-4.60, -4.24]","[-4.62, -4.02]"
+"HAC (Newey-West, 48 lags) +-1.96 s.e.","[-4.64, -4.22]","[-4.64, -4.04]"

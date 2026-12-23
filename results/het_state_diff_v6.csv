@@ -1,0 +1,3 @@
+source,Q5 minus Q1 (EUR/MWh per GW),95% CI,differs from 0
+Solar (08-18h),1.69,"[1.15, 2.32]",True
+Wind,1.16,"[0.40, 2.05]",True

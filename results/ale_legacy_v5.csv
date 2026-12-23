@@ -1,0 +1,3 @@
+source,breakpoint_MW,SSE_reduction_pct,ALE_5to95_effect_EUR,breakpoint_CI_hits_range_edge
+Solar,"9666 [2478, 12036]",62.2,-19.51,False
+Wind,"9667 [8756, 12814]",58.2,-16.4,False

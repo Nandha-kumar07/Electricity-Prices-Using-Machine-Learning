@@ -1,0 +1,4 @@
+scenario,avoided wholesale cost (M EUR/yr),% of wholesale cost
++10% solar forecast,"415 [389, 441]",2.06
++10% wind forecast,"671 [605, 729]",3.33
++10% solar and wind,"1085 [1005, 1151]",5.38

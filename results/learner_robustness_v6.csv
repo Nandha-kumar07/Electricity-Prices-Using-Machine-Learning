@@ -1,0 +1,8 @@
+setting,solar (EUR/MWh per GW),wind (EUR/MWh per GW)
+"HGB, interleaved folds (MAIN)","-4.43 [-4.71, -4.15]","-4.34 [-4.69, -3.93]"
+"HGB, random block folds (seed 1)","-4.39 [-4.63, -4.12]","-4.34 [-4.73, -3.91]"
+"HGB, random block folds (seed 2)","-4.44 [-4.67, -4.19]","-4.34 [-4.71, -3.90]"
+"HGB, random block folds (seed 3)","-4.33 [-4.57, -4.06]","-4.37 [-4.76, -3.94]"
+"HGB, random block folds (seed 4)","-4.34 [-4.56, -4.10]","-4.32 [-4.70, -3.90]"
+"ExtraTrees, interleaved folds","-4.42 [-4.70, -4.13]","-4.41 [-4.78, -3.99]"
+"Ridge (linear) baseline, interleaved folds","-4.56 [-4.82, -4.31]","-4.31 [-4.68, -3.90]"

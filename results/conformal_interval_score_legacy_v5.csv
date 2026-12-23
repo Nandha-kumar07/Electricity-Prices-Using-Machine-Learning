@@ -1,0 +1,6 @@
+method,Overall,Normal (<P75),High (P75-P95),Extreme (>=P95)
+Global split-conformal,108.03,106.12,129.27,
+Normalised (sigma-scaled),109.15,107.37,128.94,
+Mondrian (predicted regime),108.63,107.9,116.76,
+"Adaptive (ACI, 24h delay)",239.97,235.29,292.21,
+"Rolling window (90 d, 24h delay)",109.45,107.92,126.54,

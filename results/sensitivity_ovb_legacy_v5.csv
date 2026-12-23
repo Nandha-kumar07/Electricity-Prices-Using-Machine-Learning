@@ -1,0 +1,3 @@
+source,theta (EUR/MWh per GW),robustness value RV,benchmark: temperature -> C_Y2 / R2_D,benchmark: temperature -> max bias as % of |theta|,"benchmark: other weather (wind speed, clouds, humidity, pressure, rain) -> C_Y2 / R2_D","benchmark: other weather (wind speed, clouds, humidity, pressure, rain) -> max bias as % of |theta|"
+solar,-4.41,0.3934,0.005 / 0.023,2.2,0.010 / 0.002,0.8
+wind,-4.32,0.2991,0.005 / 0.027,3.3,0.010 / 0.233,15.7

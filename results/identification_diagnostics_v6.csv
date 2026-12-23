@@ -1,0 +1,4 @@
+controls,solar (EUR/MWh per GW),wind (EUR/MWh per GW),partial R2 solar,partial R2 wind
+"A. daily FE, NO weather (load + hour/month/dow)","-4.56 [-4.83, -4.28]","-4.41 [-4.78, -4.01]",0.886,0.206
+B. daily FE + temperature (CO-PRIMARY),"-4.43 [-4.71, -4.15]","-4.34 [-4.69, -3.93]",0.888,0.227
+C. daily FE + all weather (sensitivity),"-4.41 [-4.68, -4.14]","-4.32 [-4.69, -3.90]",0.889,0.407

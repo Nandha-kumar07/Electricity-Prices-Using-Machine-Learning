@@ -1,0 +1,23 @@
+moderator,source,group,est,lo,hi
+residual load quintile,Solar (08-18h),Q1: -7.1-11.7 GW,-5.39,-5.93,-4.8
+residual load quintile,Wind,Q1: -7.1-11.7 GW,-5.16,-5.9,-4.49
+residual load quintile,Solar (08-18h),Q2: 11.7-15.9 GW,-4.78,-5.22,-4.38
+residual load quintile,Wind,Q2: 11.7-15.9 GW,-4.14,-4.55,-3.72
+residual load quintile,Solar (08-18h),Q3: 15.9-18.9 GW,-4.88,-5.25,-4.53
+residual load quintile,Wind,Q3: 15.9-18.9 GW,-3.55,-3.93,-3.16
+residual load quintile,Solar (08-18h),Q4: 18.9-22.2 GW,-4.53,-4.83,-4.25
+residual load quintile,Wind,Q4: 18.9-22.2 GW,-3.9,-4.29,-3.48
+residual load quintile,Solar (08-18h),Q5: 22.2-37.9 GW,-3.7,-4.01,-3.42
+residual load quintile,Wind,Q5: 22.2-37.9 GW,-4.0,-4.62,-3.26
+season,Solar (08-18h),Winter (DJF),-4.43,-5.16,-3.76
+season,Wind,Winter (DJF),-3.96,-4.55,-3.38
+season,Solar (08-18h),Spring (MAM),-4.62,-5.21,-3.94
+season,Wind,Spring (MAM),-4.43,-5.35,-3.41
+season,Solar (08-18h),Summer (JJA),-5.03,-5.65,-4.47
+season,Wind,Summer (JJA),-3.72,-4.52,-3.11
+season,Solar (08-18h),Autumn (SON),-5.25,-5.7,-4.82
+season,Wind,Autumn (SON),-4.37,-4.97,-3.6
+weekday/weekend,Solar (08-18h),Weekday,-4.59,-4.87,-4.26
+weekday/weekend,Wind,Weekday,-3.95,-4.28,-3.5
+weekday/weekend,Solar (08-18h),Weekend,-5.54,-6.06,-5.08
+weekday/weekend,Wind,Weekend,-4.63,-5.28,-3.97

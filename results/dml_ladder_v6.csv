@@ -1,0 +1,7 @@
+target,spec,solar (EUR/MWh per GW),wind (EUR/MWh per GW),HAC se solar/wind,"partial R2 of controls, solar/wind"
+price day ahead,0. Naive (no controls),"-2.56 [-3.00, -2.12]","-2.63 [-3.54, -1.71]",0.15 / 0.38,0.00 / -0.00
+price day ahead,1. DML + trend controls | actual gen,"-3.11 [-3.73, -2.42]","-4.05 [-4.54, -3.50]",0.28 / 0.18,0.96 / 0.58
+price day ahead,2. DML + trend controls | forecast gen,"-4.20 [-5.04, -3.35]","-4.64 [-5.08, -4.06]",0.34 / 0.19,0.97 / 0.62
+price day ahead,3. DML + daily FE | actual gen,"-4.27 [-4.51, -4.00]","-3.69 [-3.98, -3.36]",0.10 / 0.13,0.87 / 0.23
+price day ahead,4. DML + daily FE | forecast gen + temperature (CO-PRIMARY),"-4.43 [-4.71, -4.15]","-4.34 [-4.69, -3.93]",0.11 / 0.15,0.89 / 0.23
+price day ahead,5. DML + daily FE | forecast gen + all weather (sensitivity),"-4.41 [-4.68, -4.14]","-4.32 [-4.69, -3.90]",0.11 / 0.17,0.89 / 0.41

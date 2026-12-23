@@ -1,0 +1,5 @@
+placebo,source,N,real_estimate,placebo_mean,placebo_sd,placebo_min,placebo_max,p_value
+A. residual-day swap,solar,500,-4.41,-0.11,0.111,-0.44,0.17,0.001996007984031936
+A. residual-day swap,wind,500,-4.32,-0.023,0.15,-0.51,0.41,0.001996007984031936
+B. profile swap (re-fitted),solar,60,-4.41,-0.088,0.102,-0.33,0.14,0.01639344262295082
+B. profile swap (re-fitted),wind,60,-4.32,-0.012,0.12,-0.33,0.21,0.01639344262295082
